@@ -62,8 +62,8 @@
                 Itil ti
                 
                 <lb n="2"/>
-                <num value="0.062"><unclear>1/16</unclear></num> <gap reason="lost" quantity="2" unit="character"/>
-                3 catirattu <g ref="sym:tam-nilam"/> <num value="0.5">1/2</num>
+                <num value="0.062"><unclear><g type="numeral">1/16</g></unclear></num> <gap reason="lost" quantity="2" unit="character"/>
+                3 catirattu <g ref="sym:tam-nilam"/> <num value="0.5"><g type="numeral">1/2</g></num>
                 
                 <lb n="3"/>
                 ykālukku vaṭakku 1 <g ref="sym:tam-kannaru"/> 1 catira

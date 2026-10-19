@@ -68,7 +68,7 @@
 		<lb n="7"/><gap reason="lost" quantity="12" unit="character" precision="low"/> pakkal 
 		<lb n="8"/>koṇṭu v-iṭṭa Āṟāṅ kaṭṭaḷai Eṭut 
 		<lb n="9"/><supplied reason="lost">tapā</supplied><!--EF: not sure, seeing the photos-->ta-vatikku mēṟku niṉṟāṉ vāykālu 
-		<lb n="10" break="no"/>kellai<!--EF: vāy[k*]kālu[k](10)k' ellai--> ṉi <gap reason="lost" quantity="4" unit="character"/> ta <g ref="sym:tam-nilam"/> 3/4 <g ref="sym:flourish-taperOut" type="punctuation">.</g>					
+		<lb n="10" break="no"/>kellai<!--EF: vāy[k*]kālu[k](10)k' ellai--> ṉi <gap reason="lost" quantity="4" unit="character"/> ta <g ref="sym:tam-nilam"/> <g type="numeral">3/4</g> <g ref="sym:flourish-taperOut" type="punctuation">.</g>					
 	</p>
 	
 </div>
